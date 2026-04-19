@@ -1,0 +1,5 @@
+<svg viewBox="0 0 48 48" width="48" height="48">
+  <rect x="8" y="14" width="32" height="20" rx="2" ry="2" fill="none" stroke="hsl(6, 60%, 28%)" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="12" y="18" width="16" height="12" rx="2" ry="2" fill="none" stroke="hsl(6, 60%, 28%)" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="28" y="22" width="8" height="4" rx="1" ry="1" fill="none" stroke="hsl(6, 60%, 28%)" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

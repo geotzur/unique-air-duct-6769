@@ -1,0 +1,8 @@
+<svg viewBox="0 0 48 48" width="48" height="48" stroke="hsl(6, 60%, 28%)" stroke-width="2.0" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Document / Form representing "Book" or "Inspection" -->
+  <path d="M10 6L38 6L38 42L10 42Z" />
+  <!-- Magnifying glass lens representing "Inspection" -->
+  <path d="M18 8A10 10 0 1 0 18 28A10 10 0 1 0 18 8Z" />
+  <!-- Magnifying glass handle -->
+  <path d="M25 25L31 31Z" />
+</svg>

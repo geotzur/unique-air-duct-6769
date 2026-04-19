@@ -1,0 +1,8 @@
+<svg viewBox="0 0 48 48" width="48" height="48">
+  <!-- Envelope body, representing email -->
+  <path d="M 4 14 L 4 38 L 44 38 L 44 14 Z" fill="none" stroke="hsl(6, 60%, 28%)" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Envelope flap, indicating the envelope is open -->
+  <path d="M 4 14 L 24 28 L 44 14 Z" fill="none" stroke="hsl(6, 60%, 28%)" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Report document, partially visible and sticking out of the envelope -->
+  <path d="M 14 8 L 14 20 L 34 20 L 34 8 Z" fill="none" stroke="hsl(6, 60%, 28%)" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg viewBox="0 0 48 48" width="48" height="48" xmlns="http://www.w3.org/2000/svg">
+  <!-- Furnace Body (Shape 1) -->
+  <rect x="12" y="6" width="24" height="36" fill="none" stroke="hsl(6, 60%, 28%)" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Blower Housing (Shape 2) -->
+  <circle cx="24" cy="30" r="8" fill="none" stroke="hsl(6, 60%, 28%)" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Fan Blades (Shape 3 - single path with three closed subpaths) -->
+  <!-- The blades radiate from the center of the blower housing. Each 'Z' command closes a subpath,
+       making each blade a closed path as required, while visually rendering as a line due to fill="none" and stroke. -->
+  <path d="
+    M 24 30 L 24 24 Z 
+    M 24 30 L 18.804 27 Z 
+    M 24 30 L 29.196 27 Z
+  " fill="none" stroke="hsl(6, 60%, 28%)" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

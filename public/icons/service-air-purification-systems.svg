@@ -1,0 +1,16 @@
+<svg width="48" height="48" viewBox="0 0 48 48">
+  <!-- Main housing of the air purification system -->
+  <rect x="16" y="10" width="16" height="12"
+        fill="none" stroke="hsl(6, 60%, 28%)" stroke-width="2.0"
+        stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- UV-C light bulb, commonly used in air purification systems installed in ducts -->
+  <rect x="22" y="22" width="4" height="18"
+        fill="none" stroke="hsl(6, 60%, 28%)" stroke-width="2.0"
+        stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Stylized representation of purified air or cleanliness emanating from the system -->
+  <path d="M 24 10 C 20 4, 28 4, 24 10 Z"
+        fill="none" stroke="hsl(6, 60%, 28%)" stroke-width="2.0"
+        stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

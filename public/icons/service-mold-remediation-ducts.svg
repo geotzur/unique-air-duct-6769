@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48"
+    stroke="hsl(6, 60%, 28%)" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- Main air duct opening -->
+    <path d="M 10 10 H 38 V 38 H 10 Z"/>
+    <!-- Mold representation (two irregular blobs within the duct) -->
+    <path d="M 15 28 C 14 26, 17 25, 18 27 S 17 30, 15 28 Z M 25 32 C 24 30, 27 29, 28 31 S 27 34, 25 32 Z"/>
+    <!-- Remediation tool (angled vacuum/brush head, interacting with the duct interior) -->
+    <path d="M 36 8 L 42 14 L 30 26 L 24 20 Z"/>
+</svg>

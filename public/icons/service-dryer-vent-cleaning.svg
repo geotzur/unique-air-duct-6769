@@ -1,0 +1,8 @@
+<svg width="48" height="48" viewBox="0 0 48 48">
+  <rect x="28" y="16" width="16" height="16" rx="4" ry="4"
+        fill="none" stroke="hsl(6, 60%, 28%)" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="12" y="23" width="20" height="2"
+        fill="none" stroke="hsl(6, 60%, 28%)" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="36" cy="24" r="4"
+          fill="none" stroke="hsl(6, 60%, 28%)" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

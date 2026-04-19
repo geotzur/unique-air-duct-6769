@@ -1,0 +1,5 @@
+<svg viewBox="0 0 48 48" width="48" height="48">
+  <path d="M 30 8 Q 31 7 32 8 L 20 40 Q 19 41 18 40 L 30 8 Z" fill="none" stroke="hsl(6, 60%, 28%)" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 15 40 L 27 40 L 27 44 L 15 44 L 15 40 Z" fill="none" stroke="hsl(6, 60%, 28%)" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 35 10 L 33 15 L 35 20 L 37 15 L 35 10 Z M 30 15 L 35 13 L 40 15 L 35 17 L 30 15 Z" fill="none" stroke="hsl(6, 60%, 28%)" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
